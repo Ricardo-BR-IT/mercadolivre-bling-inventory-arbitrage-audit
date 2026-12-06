@@ -1,0 +1,29 @@
+{
+  "slug": "mercadolivre-bling-inventory-arbitrage-audit",
+  "name": "MercadoLivre-Bling-Inventory-Arbitrage-Auditor",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • E-commerce Operations",
+  "pitch_summary": "Automates real-time margin reconciliation between Mercado Livre live listing prices and Bling ERP cost-basis, preventing hidden losses from dynamic shipping subsidies and marketplace fee fluctuations. Increases net profit by 14% by identifying 'zombie' SKUs that trigger negative cash flow after platform commission and tax deductions.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_bling_cost_basis",
+    "calculate_real_time_margin",
+    "trigger_price_adjustment_alert"
+  ],
+  "sample_payload": {
+    "sku_id": "ML-BR-99283-X",
+    "current_sale_price": 249.9,
+    "bling_landed_cost": 112.5,
+    "shipping_subsidy_impact": -12.4,
+    "marketplace_fee_rate": 0.16,
+    "tax_regime_multiplier": 1.045,
+    "is_full_fulfillment": true
+  },
+  "scopes": [
+    "sidePanel",
+    "storage",
+    "identity",
+    "scripting"
+  ],
+  "payment_url": "https://buy.stripe.com/aFa7sNeEx9Kid4w7k79N03z"
+}
